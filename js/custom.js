@@ -90,13 +90,13 @@ $(document).ready(function () {
     nav: false,
     infinite: true,
     dots: false,
-    slidesToShow: 3,
+    slidesToShow: 2,
     slidesToScroll: 1,
     responsive: [
       {
         breakpoint: 768,
         settings: {
-          slidesToShow: 2
+          slidesToShow: 1
         }
       },
       {
