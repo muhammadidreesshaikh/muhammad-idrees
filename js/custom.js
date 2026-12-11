@@ -1,3 +1,8 @@
+const copyrightYear = document.getElementById('copyright-year');
+if (copyrightYear) {
+  copyrightYear.textContent = new Date().getFullYear();
+}
+
 // loader
 setTimeout(function () {
   document.querySelector('.loader').classList.add('hide');
