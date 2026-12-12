@@ -1,11 +1,11 @@
-const copyrightYear = document.getElementById('copyright-year');
+const copyrightYear = document.getElementById("copyright-year");
 if (copyrightYear) {
   copyrightYear.textContent = new Date().getFullYear();
 }
 
 // loader
 setTimeout(function () {
-  document.querySelector('.loader').classList.add('hide');
+  document.querySelector(".loader").classList.add("hide");
 }, 2000);
 
 // nav-bar
@@ -28,25 +28,25 @@ $(function () {
     autoplayHoverPause: true,
     autoplayTimeout: 2020,
     smartSpeed: 2000,
-    animateIn: 'linear',
-    animateOut: 'linear',
+    animateIn: "linear",
+    animateOut: "linear",
     loop: true,
     nav: false,
     dots: false,
     responsive: {
       0: {
-        items: 7
+        items: 7,
       },
       300: {
-        items: 7
+        items: 7,
       },
       768: {
-        items: 7
+        items: 7,
       },
       1200: {
-        items: 8
-      }
-    }
+        items: 8,
+      },
+    },
   });
 });
 
@@ -61,31 +61,31 @@ $(function () {
     autoplayHoverPause: true,
     autoplayTimeout: 2020,
     smartSpeed: 2000,
-    animateIn: 'linear',
-    animateOut: 'linear',
+    animateIn: "linear",
+    animateOut: "linear",
     loop: true,
     nav: false,
     dots: false,
     responsive: {
       0: {
-        items: 1
+        items: 1,
       },
       300: {
-        items: 2
+        items: 2,
       },
       768: {
-        items: 3
+        items: 3,
       },
       1200: {
-        items: 5
-      }
-    }
+        items: 5,
+      },
+    },
   });
 });
 
 // slick-carousel-projects
 $(document).ready(function () {
-  $('.slick-carousel-projects').slick({
+  $(".slick-carousel-projects").slick({
     autoplay: true,
     autoplayHoverPause: true,
     autoplaySpeed: 2000,
@@ -101,22 +101,22 @@ $(document).ready(function () {
       {
         breakpoint: 768,
         settings: {
-          slidesToShow: 1
-        }
+          slidesToShow: 1,
+        },
       },
       {
         breakpoint: 480,
         settings: {
-          slidesToShow: 1
-        }
-      }
-    ]
+          slidesToShow: 1,
+        },
+      },
+    ],
   });
 });
 
 // slick-carousel-testimonail
 $(document).ready(function () {
-  $('.slick-carousel-testimonail').slick({
+  $(".slick-carousel-testimonail").slick({
     autoplay: true,
     autoplayHoverPause: true,
     autoplaySpeed: 2000,
@@ -132,15 +132,15 @@ $(document).ready(function () {
       {
         breakpoint: 768,
         settings: {
-          slidesToShow: 2
-        }
+          slidesToShow: 2,
+        },
       },
       {
         breakpoint: 480,
         settings: {
-          slidesToShow: 1
-        }
-      }
-    ]
+          slidesToShow: 1,
+        },
+      },
+    ],
   });
 });
